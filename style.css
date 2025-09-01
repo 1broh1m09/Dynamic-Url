@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(241, 241, 241);
+    font-family: "Roboto", sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+.box {
+    width: 500px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 200px;
+}
+
+.searchput {
+    width: 250px;
+    padding: 7px 5px;
+    border-radius: 5px;
+}
+
+.btn {
+    color: white;
+    width: 70px;
+    padding: 8px;
+    text-align: center;
+    border-radius: 5px;
+    background-color: rgb(0, 145, 0);
+    border: none;
+}
+
+.row {
+    gap: 6px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+ol {
+    margin-top: 20px;
+    ;
+}
